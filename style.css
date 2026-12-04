@@ -480,7 +480,7 @@ body {
 }
 .foto_love{
     position: absolute;
-    bottom: 30px;
+    bottom: 10px;
     left: 190px;
     transform: scale(0);
     animation: scaleCricle 3s var(--t) forwards ease-in-out;
